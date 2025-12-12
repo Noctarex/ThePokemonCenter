@@ -1,0 +1,228 @@
+ <!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="web_pokemon_style_2.css">
+</head>
+
+<body id = "Corps">
+
+    <header> 
+        <!-- Bloque qui permet le fond, la forme et la délimitation des autres bloques et texte -->
+        <div id = "Head_ID" class="head_div"> 
+            <!-- Bloque du texte titre du site -->
+            <div id = "Titre_Head_ID" class="titre_head_div">
+                <h1 id = "Texte_ID" class="titre_head_text"> Le centre Pokemon </h1>
+            </div>
+            <!-- Bloque pour les boutons menu et lumière -->
+            <div id = "Bouton_Head_ID" class="bouton_head_div">
+                <img id="Light_ID"  class="Changement_style" 
+                    onclick="Dark_mode2()"
+                    src="Jour_Pokemon.png"
+                    alt="Jour_Pokemon">
+                <!-- Bloque spécifique pour le menu burger -->
+                <!-- Details est une sorte de contenant permetant d'ouvrir et fermer -->
+                <details class="menu">
+                <!-- Partit que l'on peut cliquer pour justement ouvrir et fermer -->
+                <summary id = "Burger_Btn_ID" class="burger_btn">☰</summary>
+
+                <!-- Nav = Diff mais qui est plus spécifique à notre besoin actuelle qui contient des éléments et les affiches quand il est visible -->
+                <nav id = "Panel_ID" class="panel"> 
+                    <a href="webPokemon.html">
+                    <button class="head_bouton"> Acceuil </button>
+                    </a>
+                    <button class="head_bouton"> Profile </button>
+                </nav>
+                </details>
+            </div>
+
+            <p> <!-- Fond de la tête de page--> </p>
+        </div>
+    </header>
+
+
+    <main>
+        <!-- Partie 1 : Barre de recherche -->
+
+        <!-- Bloque qui permet le fond, la forme et la délimitation -->
+        <div id = "Barre_recherche_ID" class="barre_de_recherche_div">
+            <!-- Bloque barre de recherche avec image et texte -->
+            <div id = "Interieur_barre_ID" class="interieur_barre_div">
+                <img id="Loupe_ID" class="loupe_img"
+                    src="glass_symbole.png"
+                    alt="Loupe_recherche">
+                <h5 id ="Texte1_ID"> Recherche...</h5>
+            </div>
+        </div>
+        <!-- ------------------------------------------------------- -->
+        
+        <!-- Partie 2 : Filtres -->
+        
+        <!-- Bloque qui permet le fond, la forme et la délimitation des différents éléments -->
+        <div id="Filtre_Categorie_ID" class="filtrs_categories_div">
+            <!-- le texte -->
+            <div id="Filtre_Interieur_ID" class="filtrs_categories_texte">
+                <h5 id="Texte2_ID" > Filtres et catégories de cartes : </h5>
+            </div>
+            <!-- Bloque qui permet que tout les boutons soit de part égale dans le bloque -->
+            <div class="bouton_filtres_categories_div">
+                <button class="filtre_main_bouton"> Type</button>
+                <button class="filtre_main_bouton"> Starter</button>
+                <button class="filtre_main_bouton"> Légendaire</button>
+                <button class="filtre_main_bouton"> Objet</button>
+                <button class="filtre_main_bouton"> Dresseur</button>
+                <button class="filtre_main_bouton"> Terrain</button>
+                <button class="filtre_main_bouton"> Edition spécial</button>
+                <button class="filtre_main_bouton"> EX</button>
+                <button class="filtre_main_bouton"> Holographique</button>
+                <button class="filtre_main_bouton"> GX</button>
+                <button class="filtre_main_bouton"> VMAX</button>
+                <button class="filtre_main_bouton"> Arc-en-ciel</button>
+                <button class="filtre_main_bouton"> Turbo</button>
+                <button class="filtre_main_bouton"> Star</button>
+                <button class="filtre_main_bouton"> Shiny</button>
+                <!-- Ils ont le même nom pour ne pas faire exactement la même chose 16 foix (même si oui, les catres ont été fait une par une, c'était plus sûr.) -->
+            </div>
+        </div>
+        <!-- ------------------------------------------------------- -->
+
+        <!-- Partie 3 : Cartes -->
+
+        <!-- Bloque qui permet le fond, la forme et la délimitaiton des différents éléments-->
+        <div class="carte_div">
+            <!-- Texte triage -->
+            <h4 id="Texte3_ID" class="trier_texte"> Trier par...</h2>
+            <!-- Bloque qui permet le positionnement égale et correcte des cartes -->
+            <div id="Carte_placement_ID" class="carte_placement_div">
+                <!-- Bloque de la carte 1 avec image et liens -->
+                <div class="carte_1">
+                    <img
+                        src="Carte_Platine_105.png"
+                        alt="Carte_Platine_105">
+                    <p id="Texte4_ID"> ... </p>
+                    <a id = "Platine_ID" href="https://www.ebay.fr/itm/335641403625"> Ebay : Supporter - Le complot d'Hélio </a>
+                </div>
+                <!-- Bloque de la carte 2 avec image et liens -->
+                <div class="carte_2">
+                    <img
+                        src="Carte_EX_Dragon_15.png"
+                        alt="Carte_EX_Dragon_15">
+                    <p id="Texte5_ID"> ... </p>
+                    <a id ="Libegon_1_ID" href="https://www.ebay.fr/itm/197711035280?_trkparms=amclksrc%3DITM%26aid%3D1110006%26algo%3DHOMESPLICE.SIM%26ao%3D1%26asc%3D293991%2C293815%26meid%3D8b531372095d4161ab9619a9a2cb04a3%26pid%3D101875%26rk%3D1%26rkt%3D12%26sd%3D276653962113%26itm%3D197711035280%26pmt%3D1%26noa%3D0%26pg%3D2332490%26algv%3DSimplAMLv11WebTrimmedV3MskuWithLambda85KnnRecallV1V2V4ItemNrtInQueryAndCassiniVisualRankerAndBertRecallWithVMEV3CPCAutoWithCassiniEmbRecall%26brand%3DNintendo&_trksid=p2332490.c101875.m1851&itmprp=cksum%3A1977110352808b531372095d4161ab9619a9a2cb04a3%7Cenc%3AAQAKAAABcNnX%252FcPSJ4FQoNUs8iW9d3TTdveHEGYK%252F99oxoRSM0U4bA%252F0pel740HFSnLmNo8XaXFf3LY94VNsllcUHn%252FJtRSziVjKEEDlraork%252BGVpOZJJFdtIFmTnDC7UCpFP2E69q7yDRkCBMpHAWHs%252F32bJnpsae4oUfvCeeTTMMYRHTT8g%252FZTV6W6afE%252FPUcC2Ni3zpQMUZ0SmGTopbyv%252BmO7reyKXcl3RWcczUTYagMl5%252Br6duO30hjB%252BZ9Vib4ZG7Fb3HRDmiELO4pG07d%252BlZFmzTOGy1%252FZwRhzPcxAT7cUIdqygDsZeiH8OlliWP2Z4XVs5lZZFXAnqYwgQChaFwD9t7c9clit%252FzGRLFfGx0cbIFo2BuhseU0djEnGOzE7H5QRh7a9%252BTNNzfZaHgBtz3g1eJyvXmwEHibACJhmLnt5Vgl%252FzlrXHVIhfgUc0Vdps1%252FESxDvsrHy1zo6tlSeswi4ZjVI5eKkcBKtW7kgUCO4ZEUL%7Campid%3APL_CLK%7Cclp%3A2332490&itmmeta=01K7KP704ZEBAT9CZKGST1NMBK"> Ebay : Flygon 2004 - Ex Dragon Reverse Holo Rare</a>
+                    <p id="Texte6_ID"> . </p>
+                    <a id ="Libegon_2_ID" href="https://www.ebay.fr/itm/267420437276?_trkparms=amclksrc%3DITM%26aid%3D1110018%26algo%3DHOMESPLICE.COMPLISTINGS%26ao%3D1%26asc%3D293991%2C293815%26meid%3D03abae11e01e4624b49e364165e522d3%26pid%3D101196%26rk%3D4%26rkt%3D12%26sd%3D276653962113%26itm%3D267420437276%26pmt%3D1%26noa%3D0%26pg%3D2332490%26algv%3DCompVIDesktopATF2V6ReplaceKnnV4WithVectorDbNsOptHotPlRecall%26brand%3DAsmodee&_trksid=p2332490.c101196.m2219&itmprp=cksum%3A26742043727603abae11e01e4624b49e364165e522d3%7Cenc%3AAQAKAAABILgtLPsIDyOlK9%252Be8kjAsUURj4VBY1igy96vvNET9itpl3hF609JhQhCcnA33oSuVDFkWgW3PitgfhoQVULyYOWVQhRC%252FR0SAbjA8Ly5BylIFEEaWaE%252B1JmIPDh7aB4kczmH6i9tBsThYpfSzKRrn%252BiY7j03uzJTpdM7fD%252BMmjWp5tGbbCLmoUa56Ba5VtSQKsfvBFDYa5bbkmkJCGqCpDpNDb65c8bFecMCOq9udnuNl6Qrx%252F1dG7R6MgrSmFDAExV2Q09DMZTCCHnohU05dEYzu5Z%252FYiYrsCJmmvQHC%252F3y1EXNlwzOMgbQL3Lrs8n9EYZKdcWBkOkbJLpbzkGfWj65%252FGdA34auEmy444q5%252BJAufTewCRh7DO81wyfkzgV2nw%253D%253D%7Campid%3APL_CLK%7Cclp%3A2332490&itmmeta=01K7KP7050Z07Q17RP0GJXQXEB"> Ebay : Libegon 2004 - Ex Dragon Reverse Holo </a>
+                </div>
+                <!-- Bloque de la carte 3 avec image et liens -->
+                <div class="carte_3">
+                    <img
+                        src="Carte_Soleil_et_Lune_89.png"
+                        alt="Carte_Soleil_et_Lune_89">
+                    <p id="Texte7_ID"> ... </p>
+                    <a id= "Solgaleo_1_ID" href= "https://www.ebay.fr/itm/356921618776?_skw=Solgaleo+GX+2016&itmmeta=01K7KPTPJ2EJYQPJ204YHBVNQ4&hash=item531a2fb158:g:hJ8AAeSwDnNoKcwz&itmprp=enc%3AAQAKAAAA0FkggFvd1GGDu0w3yXCmi1dJucKIt5pobygtuE%2FCd%2BdGmD4XeY5f7M0rYmyJZJEnb%2FjNt6zYCuX6DFSjKB1w23xVcEo8P%2FL52Nj51i1pM6zJM9kBUJVHdXp2j1M3Nwj3fYbn24YTIkuvcxAMP%2FUtixkIezkeSFfYKY1lQZl%2BQBQtIjxsKLFtfPHckPG%2FXMiO53sb5c%2BYkNO7jSXRdYBsdex%2FPnhlOvzHDf98vCdbSJdmUo1rTQjKeyHHx8iqKmYdlgfM1fSSeXjrEtNV0UKxjH0%3D%7Ctkp%3ABk9SR6Lp6va8Zg"> Ebay : Solgaleo GX Ultra Rare 2016 Soleil & Lune</a>
+                    <p id="Texte8_ID"> . </p>
+                    <a id= "Solgaleo_2_ID" href="https://www.ebay.fr/itm/176848610293?_skw=Solgaleo+GX+2016&itmmeta=01K7KPTPJ2W6JXTY3Q6Y8D0CN0&hash=item292cffa3f5:g:Sx4AAeSwuTlnsIG2&itmprp=enc%3AAQAKAAAA8FkggFvd1GGDu0w3yXCmi1eHFrc6bcVToOHMNNuZbMV5Yh0lyjDzTzVuZkMM5IXR3tMYt6xrKTSlDUshrInNrNf1ZW84bIL27gOKGzJbp0Yhl1IT%2BfdrQ89RcW1dJy0gTzWeqZ%2Fx9VVUnlW%2FnU5uQr2%2BBuSQeinqs359MAFOkTbTZjXmnONSZuQQDQcsCfJc0bmahe3tuAsjUzZ1TS0G8G12eCXL6sm2%2F320v9AqpTZ1AiCfMiu%2BovDSWv2WYQray1IQJzP3rpyjIIpnVJul3Mw%2BiGyZyeDHrhxPYmbiYTwXMO2Mr1WF4zcmqkHH2Brm4g%3D%3D%7Ctkp%3ABk9SR6Tp6va8Zg">Ebay : Solgaleo GX Ultra Rare 2016 - Grade 9</a>
+                </div>
+                <!-- Bloque de la carte 4 avec image et liens -->
+                <div class="carte_4">
+                    <img
+                        src="Carte_Méga-Évolution_077.png"
+                        alt="Carte_Méga-Évolution_077">
+                    <p id="Texte9_ID"> ... </p>
+                    <a id="Mega_Lucario_1_ID" href="https://www.ebay.fr/itm/197774407135?_skw=Mega+lucario+ex&itmmeta=01K7KQ4C4H93XJWZWPYHZC8W29&hash=item2e0c45f5df:g:OkoAAeSw8hNo70U2&itmprp=enc%3AAQAKAAAA8FkggFvd1GGDu0w3yXCmi1e9g7UsH%2B53%2BFqeJxNjqZDeooKWkOQ37PAx7BNFCy8tzueCJbOcwlyUx1rMS%2F5%2B2KKF2kk8dF6K1EGNRy%2FxJTsm4wksn9iCT2wizO6S3aPMcUsQzUSuyCMBP6UV4BfTurhP1bD3mg86sXkzDMc1pBE1xF5jkpn7LeYJ9sRWG9up3SMgdfl0YZxkfLIu0JWMecj2yNqMdZltXyYEu3ybZAexs2LdaNec5CKSr%2BtAHrxiBipcDywJP8k88Ua%2Fa4ochn3iCasBqjyJFr%2Bv7pRctR9f2zZBm3XpNcn8xVEMvitsWQ%3D%3D%7Ctkp%3ABk9SR7bCkfe8Zg">Ebay : Méga-Lucario EX bon état </a>
+                    <p id="Texte10_ID"> . </p>
+                    <a id="Mega_Lucario_2_ID" href="https://www.ebay.fr/itm/336233217525?_skw=Mega+lucario+ex&itmmeta=01K7KQ4C4JWYZNMJPAZVMFET0P&hash=item4e490fbdf5:g:7N0AAeSw7EFo7t1W&itmprp=enc%3AAQAKAAAA8FkggFvd1GGDu0w3yXCmi1emfBUWLkgDQtjqLy7oD0jMpwnaxe8j5SLg%2FWEhZ3q4amWfJlvxa8LnUvCSKNcVoSt%2B%2F76EuFcddzRNZS85ajsf8q4p0OVrYGYWpxI%2FqPSjzFF6VGMuuuLlJEpp34jOqNeeJHarxeOIa7eukSgaKm%2FSq8cMDB9EuREGRlQ4qQSIbxG3XNZB8%2BBnfWGJyZc4LtQw9LuLNX9kDrTB2KA4fp%2B0z8BAXs%2B%2BtZNCbHR2Ods1T5MxN3bwrhBo6%2BpqVLKqsG0MBDab4AynjsDCaYmPC8JJLhcEI%2FYNFfkkB1NTsSP8Lw%3D%3D%7Ctkp%3ABk9SR7jCkfe8Zg"> Ebay : Méga-Lucario EX </a>
+                </div>
+                <!-- Bloque de la carte 5 avec image et liens -->
+                <div class="carte_5">
+                    <img
+                        src="Carte_Zénith_Suprême_054.png"
+                        alt="Carte_Zénith_Suprême_054">
+                    <p id="Texte11_ID"> ... </p>
+                    <a id="Zeraora_1_ID" href="https://www.ebay.fr/itm/157190605713?_skw=Zeraora+Vmax&itmmeta=01K7KQFEE75NXWCW25Z2N6CQA1&hash=item24994a4b91:g:3aAAAeSwjilofzWP&itmprp=enc%3AAQAKAAAA8FkggFvd1GGDu0w3yXCmi1f02EoSRYL8T9hd%2FI%2FXCS9vwPk07CcX3raDBRcinSHRKNQMyCLpmiTrvX55UjEyp7l54Zwnux7b4g9NqXbLLkpK%2Bwoobk2sunmrYhwLThw2Jjjav7oRSKF93TAB7InSXD9b%2BEpJXBkcXh5V0LgIcXywc1SytCglWYz6darYVKp2SBKS50RSdMLmJkMFZFP8IlOh%2F4zYTvkNqtkbDXNvFx841rzo8JBHnUbtVjeBXNwjN1a8ave7eKnf9PPANlUwDoPwZmfRh0HTIfmqE17iYY7pA5N%2Fx95EYerMqKXIh0GhEQ%3D%3D%7Ctkp%3ABk9SR6Dnvfe8Zg">Ebay : Zeraora Vmax full art</a>
+                    <p id="Texte12_ID"> . </p>
+                    <a id="Zeraora_2_ID" href="https://www.ebay.fr/itm/356951733015?_skw=Zeraora+Vmax&itmmeta=01K7KQFEE7E1V3YTPDHTNFWB02&hash=item531bfb3317:g:3YoAAeSwLD1oMC5R&itmprp=enc%3AAQAKAAAA0FkggFvd1GGDu0w3yXCmi1fVkPzaSc3kKtSHk94Rvj95ReBKzYpg%2Fg3EjHDHbelMSeTqab2taIB4rfjJqggrNYvr2cznZ%2BEZv7hzBL0H1jrr5Cu175q98fR0N2rqOo1KzrU8x7c8aq1bYI%2FRoqfo704X0h7gkjaGR43LpHjpY5nAxotTBuara3Phmqf5BcITPmDUE52DnFuOz9GBMRAyfYOIN4t%2BfNSTBGUW2%2BMT7fH9V5yJ7vRZmL%2FitSGUM5wEQ7a0OYpRPPmlR%2FDgpIuiku4%3D%7Ctkp%3ABk9SR6Lnvfe8Zg">Ebay : Zeraora Vmax full art - Version Japonaise </a>
+                </div>
+            </div>
+            <!-- Bloque qui permet le positionnement égale et correcte des cartes -->
+            <div id="Carte_placement2_ID" class="carte_placement_div">
+                <!-- Bloque de la carte 6 avec image et liens -->
+                <div class="carte_6">
+                    <img
+                        src="Carte_Zénith_Suprême_GG46.png"
+                        alt="Carte_Zénith_Suprême_GG46">
+                    <p id="Texte13_ID"> ... </p>
+                    <a id="Deoxys_1_ID" href="https://www.ebay.fr/itm/306363831491?_skw=Deoxys+Vstar&itmmeta=01K7KQJ8G4XRT7ZWATGSAABRHH&hash=item4754b514c3:g:LUUAAOSwWzxoWAk-&itmprp=enc%3AAQAKAAAA8FkggFvd1GGDu0w3yXCmi1fM%2Fe7tMcwRe%2B%2Bd9xTrMHkMTRKy9GBPpVeOMfZgB9HsP13q25NCOb%2FrRxhyv0zYN2%2FNb%2Fu9z3jX5N8p0fqz%2F3RKbynmqNmUrQMfvvgc7%2F0L98G3pAjH9CRPky7jJOjo0HLz4CCDRnn%2FMGVvfS6UECmx2l6bzwgc%2BDjLXTbqfmZlqMOnhOdTPAUzSIwGBpw%2FO%2Biblmc7FTJwObTMQgHfGkCmDCtHSyAUYnbaupd%2BauMrzUB9a%2FnBctDfQwyoUqRuY%2FgFKeETRmCpW4UkQkfAHAFUD8%2BBeK86MlJbXzy6EuNr9Q%3D%3D%7Ctkp%3ABk9SR5iIyfe8Zg">Ebay : Doexys Vstar full art rare - Version Japonaise</a>
+                    <p id="Texte14_ID"> . </p>
+                    <a id="Deoxys_2_ID" href="https://www.ebay.fr/itm/257155035983?_trkparms=amclksrc%3DITM%26aid%3D1110018%26algo%3DHOMESPLICE.COMPLISTINGS%26ao%3D1%26asc%3D293991%2C293815%26meid%3D9fa362752dbd41b7bcbd8e6ee2420f9b%26pid%3D101196%26rk%3D2%26rkt%3D12%26sd%3D364127160807%26itm%3D257155035983%26pmt%3D1%26noa%3D0%26pg%3D2332490%26algv%3DCompVIDesktopATF2V6ReplaceKnnV4WithVectorDbNsOptHotPlRecall%26brand%3DThe%2BPok%25E9mon%2BCompany&_trksid=p2332490.c101196.m2219&itmprp=cksum%3A2571550359839fa362752dbd41b7bcbd8e6ee2420f9b%7Cenc%3AAQAKAAABMLgtLPsIDyOlK9%252Be8kjAsUURj4VBY1igy96vvNET9itpl3hF609JhQhCcnA33oSuVDFkWgW3PitgfhoQVULyYOW3g8p6yisK3oNZW61CbWTM%252BOydRQezLYh%252FYp11z0H1UUsrxBzpCBaz%252FfIYSW%252FTwbQa9i36BXmQSQN005nsVdTjjVPXAhbfccKB%252BzsGCbSg0f2D1H2hBJwv0Y5a5lkskNSACFjeq83qubH5il1HXd7GaE13LKy%252BMf50nVlrK77i2iPWWwQOhCPa%252BwlZ2%252F%252BsTVGmVD%252FB6RAfdMLhZTEjbgHmq3Wdmw4UtwtonMSTXK0%252FCax06xCKzbCAL5Hxa%252FUeB5bqJ5pRdbspkCA1LtAhynx45kwTlxBpoGNkOOho69GgJ2JjaEtEe4ritQagNGe6TPk%253D%7Campid%3APL_CLK%7Cclp%3A2332490&epid=8058547964&itmmeta=01K7KQQ9TFQ3CTM1PMDA4ZH4Z8">Ebay : Doexys Vstar full art rare </a>
+                </div>
+                <!-- Bloque de la carte 7 avec image et liens -->
+                <div class="carte_7">
+                    <img
+                        src="Carte_Diamant_&_Perle_Tempête_3.png"
+                        alt="Carte_Diamant_&_Perle_Tempête_3">
+                    <p id="Texte15_ID"> ... </p>
+                    <a id="Simiabraz_ID" href="https://fr.shopping.rakuten.com/offer/buy/196808540/pokemon-simiabraz-niv-49.html"> Rakuten : Simiabraz Niv.49 - Holo Rare 2009</a>
+                </div>
+                <!-- Bloque de la carte 8 avec image et liens -->
+                <div class="carte_8">
+                    <img
+                        src="Carte_Platine_Rivaux_Émergeants_100.png"
+                        alt="Carte_Platine_Rivaux_Émergeants_100">
+                    <p id="Texte16_ID"> ... </p>
+                    <a id="Energie_Acier_1_ID" href="https://www.ebay.fr/itm/389094513120?_skw=energie+metal+2009+holo&itmmeta=01K7KQYGVNVGYDW18BDJJHY8CX&hash=item5a97d719e0:g:YjsAAeSwtvdo7kuj&itmprp=enc%3AAQAKAAAA0FkggFvd1GGDu0w3yXCmi1fPMt47aXu%2Fx98yeeHU4ryT6FfJi9qdQg%2FkatX%2BFNKJkDOKC6SmAN8C2FIyZj7AU7WQ2kUrqDvuBIgUcgsZt3nNMGQfKF1m%2FCxw2B78bzDgJuM98NfmDN3f1pXAb5KBiaUZwrC0GvkJENrTyzUd2Ja0NgZnPe5OhCVgWo6GfaWGQ7xZPBQA6b3Slm6Oq7csYg%2BcppytV4ox%2FvewcLJO9G6AKPUbnKIL7iya6zT9L%2BJFZa%2F%2BvN9QanS0afQVWovtUKg%3D%7Ctkp%3ABk9SR4SO-ve8Zg">Ebay : Energie Métale Reverse Holo 2009 </a>
+                    <p id="Texte17_ID"> . </p>
+                    <a id="Energie_Acier_2_ID" href="https://www.ebay.fr/itm/204757267123?_skw=energie+metal+2009+holo&itmmeta=01K7KQYGVP99KTSAZKA416BT38&hash=item2fac7bf2b3:g:LloAAOSwVXxmJedf&itmprp=enc%3AAQAKAAAA8FkggFvd1GGDu0w3yXCmi1evm%2FbAxcYi6cHZ4xu1PF9Y8lagxnhUCj0%2B3gcqXluvteHAmWb9zc4Uip%2B7UAmm1i7iNCD7cOp4FoGykBQzN68HCl%2Fv3XbuFz60AtCiFl7G0kgKAxNoARRejx2dhYTxEAL8ApBbcNFWBBynM1QJ%2FRdZf20aa6sVdhRhjdRc34pvggQf0uOpgfEXACWtVtAwVi4BgmjIGG8BwN3aeOhIsIL1CwxRnG9uGy%2Fy9SRc1ZHx49l5gCrcw47AmkymJkHWWRQgHBMOpN%2BxQb%2F8%2FG1WFLb5h2q9sHdNhjV3BvdGw62juw%3D%3D%7Ctkp%3ABk9SR4iO-ve8Zg">Ebay : Energie Métale Reverse Holo 2009 - LP</a>
+                </div>
+                <!-- Bloque de la carte 9 avec image et liens -->
+                <div class="carte_9">
+                    <img
+                        src="Carte_POP_Series_5_17_(Célébrations).png"
+                        alt="Carte_POP_Series_5_17">
+                    <p id="Texte18_ID"> ... </p>
+                    <a id="Noctali_1_ID" href="https://www.ebay.fr/itm/187637619677?_skw=Noctali+star+2007&itmmeta=01K7KR3W5T74WDFXE1TPK5AA5N&hash=item2bb012dbdd:g:0KkAAeSwZBJo6DIA&itmprp=enc%3AAQAKAAAA0FkggFvd1GGDu0w3yXCmi1eoLAbHTrafYvUs7h9SiXUUI1wIfx71i55wvqxJ0h6fZ23C35cqKjlfURUVT66n7rVPHVQ0diswQjpPQapdlZHtH3CLAtLTqk%2BZyTkVV%2FQ3c6Zf2w8r3t%2BlKd739cpGDETdY1IkRpmIsZ1%2BIGk%2B%2FwChcUbXVlvcqXqxxXvJm8CLeGRIWH2T9PgYa7duALjSPmthCctV7bV3RuXYXti58vdX45izEJSkAZ6RVQt8o1sBVkLWYPbuGTKRAKTQYUDm0TQ%3D%7Ctkp%3ABk9SR4TDj_i8Zg"> Ebay : Noctali Star POP 5 - Célébrations 25 Ans - Grade 9,5 </a>
+                    <p id="Texte19_ID"> . </p>
+                    <a id="Noctali_2_ID" href="https://www.ebay.fr/itm/376605853988?_skw=Noctali+star+2007&itmmeta=01K7KR3W5TMETAKRSVKNAW9JH4&hash=item57af754924:g:NhQAAeSwj79o5gyl&itmprp=enc%3AAQAKAAAA0FkggFvd1GGDu0w3yXCmi1fXj%2BlgUEzq4fMtdjc7x%2FUezJ3RE1%2B2TjK9AtsfIw1YdM2eNEQD85eArvgDXfItwNERQbnPpQXEfOyHAs2ejBEKmuyWzSQpmG16mQtvU12%2F491j2VFvUuukH2ia9mHr0I058WKBvUUqIcwnvvwQ7VXFp16D0v6BiFMsOnfZJanSIR6i2mtIECXMt3p7rQfN%2FMBM1F2D%2FlzR611D1l4ufKjZp6VUCQE0agySDCVFY68z1WCSfeYXVrABfMLeCz1o5r8%3D%7Ctkp%3ABk9SR4TDj_i8Zg">Ebay : Noctali Star POP 5 - Célébrations 25 Ans - Grade 9</a>
+                </div>
+                <!-- Bloque de la carte 10 avec image et liens -->
+                <div class="carte_10">
+                    <img
+                        src="Carte_Diamant_&_Perle_Merveilles_Secrètes_52.png"
+                        alt="Carte_Diamant_&_Perle_Merveilles_Secrètes_52">
+                    <p id="Texte20_ID"> ... </p>
+                    <a id="Kecleon_ID" href="https://www.ebay.fr/itm/389013100198?_skw=Kecleon+niv.+28&itmmeta=01K7KR9JVZ26W7H95YGFJQJ0CG&hash=item5a92fcd6a6:g:6W0AAOxyhlJRdOYF&itmprp=enc%3AAQAKAAAA8FkggFvd1GGDu0w3yXCmi1eel6CbO5hQezvESEvevUOsQionICYSPJSHez5wAzS4M6wzDJqX781yTjti%2BQeOKiaQ6mnRqYfG82Mk58l6UyVHJaUxNJc3055Eey2UCq64vetl%2FcMOg42%2Bu32QnDw3upGkQDIwfVaNmiAcgF69TfcaqIAzs3nOEltsIL0oLctqqHlvAUj%2Bgk4LLFe%2Fruvtuv6J1Ki5Ji7NiDwN0dntIi8VV7cvBrwY%2Fhq37DVKurr%2FvUlmYyXjz%2B8%2FLq6IyGnLAJ7xVhzW4%2BD2CKXLweSSEykg2UQGRH7I5ZsSwQKnSP9Sew%3D%3D%7Ctkp%3ABk9SR5Supvi8Zg"> Ebay : KECLEON niveau 28 2008</a>
+                    <p id="Texte21_ID"> . </p>
+                </div>
+            </div>
+        </div>
+        <!-- ------------------------------------------------------- -->
+        <div class="espace_div">
+            <P> <!-- permet l'espace --> </P>
+        </div>
+    </main>
+
+
+    <footer>
+        <!-- Bloque qui permet le fond, la forme et la délimitaiton des éléements en général-->
+        <div id = "foot_ID" class="foot_div">
+            <!-- Bloque pour le contacte avec texte et bouton-->
+            <div id = "contacte_ID" class="contacte_foot_texte">
+                <h5 id="Texte22_ID"> Contactez-nous ici en cas de besoins, bugs, problèmes et autres questions !</h5>
+                <button id = "appel_ID" class="foot_bouton"> Contactez-nous ! </button>
+            </div>
+            <!-- Bloque pour les droits, lois, etc... -->
+            <div id = "droit_ID" class="droit_foot_texte">
+                <h5 id="Texte23_ID"> Liens, lois, droits, crédits, conditions d'utilisateur</h5>
+                <button id = "legalite_ID" class="foot_bouton"> Légalité </button>
+            </div>
+        </div>
+    </footer>
+
+<script src="Web__Pokemon2.js"></script>
+
+</body>
+
+</html>

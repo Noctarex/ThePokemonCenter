@@ -1,0 +1,161 @@
+ <!DOCTYPE html>
+<html>
+
+<head> <!-- Ne pas changer -->
+    <meta charset="utf-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="web_Pokemon_style.css">
+</head>
+
+<body id = "Corps">
+
+    <header> 
+        <!-- Bloque qui permet le fond, la forme et la délimitation des autres bloques et texte -->
+        <div id = "Head ID" class="head_div"> 
+            <!-- Bloque du texte titre du site -->
+            <div id = "titre head ID" class="titre_head_div">
+                <h1 id = "Texte" class="titre_head_text"> Le centre Pokemon </h1>
+            </div>
+            <!-- Bloque pour les boutons menu et lumière -->
+            <div id = "Bouton head ID" class="bouton_head_div">
+                <img id="Lumineux"  class="Changement_style" 
+                    onclick="Dark_mode()"
+                    src="Jour_Pokemon.png"
+                    alt="Jour_Pokemon">
+                <!-- Bloque spécifique pour le menu burger -->
+                <!-- Details est une sorte de contenant permetant d'ouvrir et fermer -->
+                <details class="menu">
+                <!-- Partit que l'on peut cliquer pour justement ouvrir et fermer -->
+                <summary id = "burger_btn_ID" class="burger_btn">☰</summary>
+
+                <!-- Nav = Diff mais qui est plus spécifique à notre besoin actuelle qui contient des éléments et les affiches quand il est visible -->
+                <nav id = "panel_ID" class="panel"> 
+                    <a href="webPokemon_2.html">
+                    <button class="head_bouton"> Recherche </button>
+                    </a>
+                    <button class="head_bouton"> Profile </button>
+                </nav>
+                </details>
+            </div>
+
+            <p> <!-- Fond de la tête de page--> </p>
+        </div>
+    </header>
+
+
+    <main>
+        <!-- Partie 1 : Présentation du site -->
+
+        <!-- Bloque qui permet le fond, la forme et la délimitation -->
+        <div id = "main_texte_ID" class="main_texte">
+            <!-- Bloque qui contient le texte de présentation -->
+            <div class="presentation_texte">
+                <h3 id = "Texte1" > Bonjour et bienvenue !</h3>
+                <p id = "Texte2" > Vous vous trouvez actuellement sur un site d'échange de cartes du jeu Pokémon. Quand vous trouverez une carte qui vous intéresse, vous pourrez directement aller l'acheter ou bien aller contacter le propriétaire pour avoir les détails de l'achat, essayer de négocier et peut-être faire un vrai échange de carte pour que cela soit de valeur équivalente. Soyez courtois et polis entre vous et nous espérons que vous passerez un agréable moment sur notre site ! De plus il y aura parfois les actualités sur les jeux Pokémon ou bien de petites anecdotes.</p>
+                <p id = "Texte3" > ... </p>
+                <p id = "Texte4" class="rappel_texte"> *Pour pouvoir agir et acheter sur ce site, n'oubliez pas de vous créer un compte ou bien de vous connecter à votre compte !</p>
+            </div>
+            <!-- Bloque image de présentation -->
+            <div class="presentation_img"></div>
+                <img class="image_pokemon_logo"
+                    src="pokemon_logo.png"
+                    alt="pokemon_logo">
+            </div>
+        </div>
+        <!-- ------------------------------------------------------- -->
+
+        <!-- Partie 2 : Cartes de la semaine -->
+        
+        <!-- Bloque qui permet le fond, la forme et la délimitaiton des différents éléments-->
+        <div id = "mise_en_avant_ID" class="mise_en_avant_texte">
+            <!-- Bloque contenant le "titre" de la catégorie -->
+            <div class="titre_mise_en_avant_texte">
+                <h2 id = "Texte5" > Cartes les plus recherchées de la semaine :</h2>
+            </div>
+            <!-- Bloque qui permet le positionnement égale et correcte des cartes -->
+            <div id = "Carte_mise_avant_ID" class="carte_mise_en_avant_texte">
+                <!-- Bloque de la carte 1 avec image et liens -->
+                <div class="carte_n1">
+                    <img class="Pikachu_Illustrator_1998_img"
+                        src="Pikachu_Illustrator_1998.jpg"
+                        alt="Pikachu_Illustrator_1998">
+                    <p id = "Texte6" > ... </p>
+                    <a id = "Pikachu_ID" href="https://www.ebay.fr/itm/362931142416">Ebay Pikachu Illustrator (1998)</a>
+                </div>
+                <!-- Bloque de la carte 2 avec image et liens -->
+                <div class="carte_n2">
+                    <img class="Carte_Promo_TPCi_01_img"
+                        src="Carte_Promo_TPCi_01_(Ishihara-GX).jpg"
+                        alt="Carte_Promo_TPCi_01_">
+                </div>
+                <!-- Bloque de la carte 3 avec image et liens -->
+                <div class="carte_n3">
+                    <img class="Carte_Promo_Koikingu_Tamamushi_Daigaku_img"
+                        src="Carte_Promo_Koikingu_Tamamushi_Daigaku.jpg"
+                        alt="Carte_Promo_Koikingu_Tamamushi_Daigaku">
+                    <p id = "Texte7" > ... </p>
+                    <a id ="Tamamushi_ID" href="https://www.ebay.fr/itm/185405629558"> Ebay Magikarp Tamamushi (1998)</a>
+                </div>
+                <!-- Bloque de la carte 4 avec image et liens -->
+                <div class="carte_n4">
+                    <img class="dracofeu_shiny_holo_VMAX_img"
+                        src="dracofeu_shiny_holo_VMAX.JPG"
+                        alt="dracofeu_shiny_holo_VMAX">
+                    <p id = "Texte8" > ... </p>
+                    <a id = "Dracofeu1_ID" href="https://www.pricsy.fr/product-B0DSWQDKXN.html"> Amazone dracofeu shiny holo VMAX</a>
+                    <p id = "Texte9" > . </p>
+                    <a id = "Dracofeu2_ID" href="https://www.bebeboutik.fr/p/dracaufeu-vmax-sv107-full-art-shiny-chromatique-ultraboost-x-epee-et?srsltid=AfmBOoqCvEl58IIBdA97bl3ZgENKVQ53buKsoXhPLYUqmgFjygJDnlKx6RI"> Bebeboutik dracofeu shiny holo VMAX</a>
+                    <p id = "Texte10" > . </p>
+                    <a id = "Dracofeu3_ID" href="https://www.ebay.fr/itm/254905247664?mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=CAMPAIGNID&toolid=10029&customid=CUSTOMID&_trkparms=ispr%3D1&amdata=enc%3A13NicGXkFS1Kv57CycSnaUQ3"> Ebay dracofeu shiny holo VMAX</a>
+                </div>
+            </div>
+        </div>
+        <!-- ------------------------------------------------------- -->
+
+         <!-- Partie 3 : News de la semaine -->
+
+        <!-- Bloque qui peremt le fond, la forme et la délimitation des éléments-->
+        <div class="News_semaine_div">
+            <!-- Bloque image des News -->
+            <div class="legends-za-key-art">
+                <img class="legends-za-key-art_img"
+                    src="legends-za-key-art-v0-mj9ez1svmzff1.webp"
+                    alt="legends-za-key-art">
+            </div>
+            <!-- Bloque texte des news -->
+            <div class="News_text">
+                <h5 id = "Texte11" >Nouveauté du jour :</h5>
+                <p id = "Texte12" >Pokémon ZA est sorti ! Et si vous voulez l'acheter, allez à la Fnac, ils sont moins chers.</p>
+                <a id = "Actualite_ID" href="https://legends.pokemon.com/fr-fr">Actualités | Légendes Pokémon : Z-A</a>
+            </div>
+        </div>
+        <!-- ------------------------------------------------------- -->
+        <div class="espace-div">
+            <P> <!-- permet l'espace --> </P>
+        </div>
+    </main>
+
+
+    <footer>
+        <!-- Bloque qui permet le fond, la forme et la délimitaiton des éléements en général-->
+        <div id = "Foot_ID" class="foot_div">
+            <!-- Bloque pour le contacte avec texte et bouton-->
+            <div id = "Contacte_ID" class="contacte_foot_texte">
+                <h5 id = "Texte13"> Contactez-nous ici en cas de besoins, bugs, problèmes et autres questions !</h5>
+                <button id = "Appel_ID" class="foot_bouton"> Contactez-nous ! </button>
+            </div>
+            <!-- Bloque pour les droits, lois, etc... -->
+            <div id = "Droit_ID" class="droit_foot_texte">
+                <h5 id = "Texte14"> Liens, lois, droits, crédits, conditions d'utilisateur</h5>
+                <button id = "Legalite_ID" class="foot_bouton"> Légalité </button>
+            </div>
+        </div>
+    </footer>
+
+<script src="Web__Pokemon.js"></script>
+
+</body>
+
+</html>
